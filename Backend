@@ -1,0 +1,15 @@
+git init
+git branch -M main
+git config user.name "Fernando Caetano"
+git config user.email "highestsoulusa@gmail.com"
+
+# cria .gitignore básico, se não existir
+printf "%s\n" \
+"node_modules/" ".next/" "dist/" ".turbo/" ".vercel/" \
+".env" ".env.*" ".DS_Store" ".idea/" ".vscode/" "coverage/" \
+> .gitignore
+
+git add .
+git commit -m "chore: first commit - PayLoopPro API"
+git remote add origin https://github.com/admin/paylooppro-api.git
+git push -u origin main
